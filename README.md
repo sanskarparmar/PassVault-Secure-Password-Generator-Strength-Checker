@@ -1,35 +1,45 @@
-# PassVault-Secure-Password-Generator-Strength-Checker
-PassVault is a lightweight, privacy-first web app that generates strong random passwords and checks the strength of existing ones. It is built with plain HTML, CSS and JavaScript – no frameworks, no dependencies, no backend. Everything runs in your browser, and no password is ever sent to a server.
+PassVault: Secure Password Generator & Strength Checker
+
+A lightweight, privacy-first web app that generates strong random passwords and checks the strength of existing ones. Built with plain HTML, CSS and JavaScript, with no frameworks and no backend. Passwords are processed in your browser and never sent to a server.
+
+Table of Contents
+Features
+Security Notes
+Tech Stack
+Project Structure
+Getting Started
+Usage
+Limitations
+Author
 Features
 Password Generator
 Adjustable length from 4 to 64 characters
-Character options: uppercase, lowercase, numbers and symbols
-Advanced options:
-Exclude similar characters (i, l, 1, L, o, 0, O)
-Exclude duplicate characters
-At least one character from every selected type is included
+Uppercase, lowercase, number and symbol options
+At least one character from every selected type
+Option to exclude similar characters (i, l, 1, L, o, 0, O)
+Option to exclude duplicate characters
 One-click copy to clipboard
-Live strength meter (Weak, Fair, Good, Strong)
+Live strength meter: Weak, Fair, Good, Strong
 Password Checker
-Checks a password against 5 requirements: 8+ characters, uppercase, lowercase, number and special character
-Suggestions on what to add
-Show/Hide toggle for the entered password
+Checks for 8+ characters, uppercase, lowercase, number and special character
+Suggests what to add
+Show/Hide toggle
 Interface
-Dark and light theme toggle
-Responsive layout for desktop and mobile
+Dark and light themes
+Responsive on desktop and mobile
 Security Notes
-Passwords are generated with the Web Crypto API (crypto.getRandomValues), not Math.random().
-Rejection sampling avoids modulo bias.
-A secure Fisher-Yates shuffle randomizes character positions.
-No network requests are made and nothing is stored.
-The strength checker is a simple rule-based check (length and character variety). It does not detect common passwords or dictionary words.
+Uses the Web Crypto API (crypto.getRandomValues) instead of Math.random()
+Uses rejection sampling to avoid modulo bias
+Uses a secure Fisher-Yates shuffle to randomize character positions
+Does not store or transmit passwords
+The only external resource is Google Fonts
 Tech Stack
-HTML5
-CSS3
-Vanilla JavaScript (ES6+)
-Google Fonts (DM Sans, Outfit)
+Technology	Purpose
+HTML5	Structure
+CSS3	Styling and themes
+JavaScript (ES6+)	App logic
+Google Fonts	DM Sans and Outfit
 Project Structure
-passvault/
 ├── index.html
 ├── style.css
 ├── script.js
@@ -37,15 +47,28 @@ passvault/
     └── purple-bg.jpg
 Getting Started
 bash
-git clone https://github.com/<your-username>/passvault.git
-cd passvault
+git clone https://github.com/sanskarparmar/PassVault-Secure-Password-Generator-Strength-Checker.git
+cd PassVault-Secure-Password-Generator-Strength-Checker
 
 Open index.html in your browser. No build step or installation is needed.
 
 Usage
-Move the slider to choose the password length.
-Select the character types you want.
-Optionally enable Advanced to exclude similar or duplicate characters.
-Click Generate Password.
-Click Copy to copy the password.
-Use the Password checker to test an existing password.
+
+Generate a password
+
+Set the length with the slider.
+Select the character types.
+Optionally enable the advanced exclusions.
+Click Generate Password, then Copy.
+
+Check a password
+
+Enter it in the Password Checker and follow the suggestions.
+
+Limitations
+
+The checker is rule-based (length and character variety). It does not detect common passwords or dictionary words.
+
+Author
+
+Sanskar Parmar
